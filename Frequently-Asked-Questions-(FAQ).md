@@ -6,7 +6,7 @@
 
 1. You should not change DXVK-SAO default settings. Its default settings are aimed at the widest possible compatibility.
 
-2. For users that want to change DXVK-SAO settings, you should recommend to use [`DXVK_CONFIG` environment variable or usage of `dxvk.conf` configuration file](https://github.com/Digger1955/dxvk-sao?tab=readme-ov-file#dxvkconf-config-file-location). They both are using the same syntax and provide access to the same settings. DXVK-SAO fully implements upstream DXVK, DXVK-GPLAsync and DXVK Low Latency and their respective settings, which can be configured using `DXVK_CONFIG` environment variable or `dxvk.conf` configuration file.
+2. For users that want to change DXVK-SAO settings, you should recommend to use [`DXVK_CONFIG` environment variable or usage of `dxvk.conf` configuration file](https://github.com/Digger1955/dxvk-sao?tab=readme-ov-file#dxvkconf-config-file-location). They both are using the same syntax and provide access to the same settings.
 
 3. You should always provide link to the [dxvk.conf Options Guide](https://github.com/Digger1955/dxvk-sao/wiki/dxvk.conf-Options-Guide), so the user can fine-tune DXVK-SAO for specific needs.
 
