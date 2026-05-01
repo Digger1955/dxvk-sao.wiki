@@ -24,10 +24,10 @@ Due to an unknown issue in D3D9-part of DXVK-Sarek source code, that is present 
     - `GCC`: Added `-ffunction-sections`, `-fdata-sections`, `-Wl,--gc-sections` flags.
       - Has the same effect as `/Gw`, `/GF`, `/Gy`, `/OPT:REF,ICF` for `MSVC` - reduces DLLs size and potentially improves performance.
     - `GCC-SSE4.2-O3-LTO-INTEL`: Added `-mbmi`, `-mbmi2`, `-mmovbe` flags.
-      - Allows compiler usage of BMI, BMI2 and MOVBE instructions, which improve CPU-bound performance. These instructions are non-AVX part of `x86-64-v3` set and do not change DXVK-GPLALL requirements specified in [Builds Reference Guide](https://github.com/Digger1955/dxvk-sao/wiki/Builds-Reference-Guide). 
+      - Allows compiler usage of BMI, BMI2 and MOVBE instructions, which improve CPU-bound performance. These instructions are non-AVX part of `x86-64-v3` set and do not change DXVK-SAO requirements specified in [Builds Reference Guide](https://github.com/Digger1955/dxvk-sao/wiki/Builds-Reference-Guide). 
         - **Note**: `MSVC-AVX2-O1_Oi_Ob3-LTCG-AMD64` build uses all of these instructions as a part of `/arch:AVX2`. `MSVC-SSE4.2-O1_Oi_Ob3-LTCG-INTEL64` build does not use these instructions, due to `/arch:SSE4.2`, and there is no way to specify usage of separate instruction in `MSVC` compiler.
     - `GCC-SSE4.2-O3-LTO-GENERIC`: Added `-mbmi`, `-mmovbe` flags.
-      - Allows compiler usage of BMI and MOVBE instructions, which improve CPU-bound performance. These instructions are non-AVX part of `x86-64-v3` set and do not change DXVK-GPLALL requirements specified in [Builds Reference Guide](https://github.com/Digger1955/dxvk-sao/wiki/Builds-Reference-Guide). 
+      - Allows compiler usage of BMI and MOVBE instructions, which improve CPU-bound performance. These instructions are non-AVX part of `x86-64-v3` set and do not change DXVK-SAO requirements specified in [Builds Reference Guide](https://github.com/Digger1955/dxvk-sao/wiki/Builds-Reference-Guide). 
         - **Note**: `-mbmi2` flag is not used, in order to avoid performance regression on AMD CPUs up to and including Zen2, due to usage of BMI2 `PDEP/PEXT` instructions.
     - `MSVC`: Changed optimization level from `/O2` to `/O1` with `/Oi`.
       - CPU-bound performance improvements. For DXVK-type workloads (DirectX-to-Vulkan translation layer) on out-of-order CPUs (all x86-64 CPUs) fitting a code segment into the instruction cache is preffered to fastest code. Older CPUs with slower and smaller cache will see the most significant performance improvements.
