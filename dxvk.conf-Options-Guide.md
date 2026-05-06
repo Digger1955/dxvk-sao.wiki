@@ -151,9 +151,15 @@ Observations from Digger1955's own testing:
  - https://asawicki.info/news_1740_vulkan_memory_types_on_pc_and_how_to_use_them
  - https://gpuopen.com/learn/video-memory-profiling-wpa/
 
-If this option is set for specific application in [config.cpp](https://github.com/doitsujin/dxvk/blob/master/src/util/config/config.cpp), **DO NOT** change its value, unless External GPU (eGPU) is used. If eGPU is used `d3d11.cachedDynamicResources = a` is the recommended value. Additional Info: 
+`d3d11.cachedDynamicResources = a` is universally beneficial for performance on ARM System-on-Chips (SoCs) (Qualcomm/MediaTek/Rockchip etc.) and theirs GPUs (Adreno/Mali/PowerVR etc.), due to their underlying architecture. If ARM SoC is used - `d3d11.cachedDynamicResources = a` is the recommended value. Additional Info:
+ - [e3d3f69](https://github.com/doitsujin/dxvk/commit/e3d3f69fe3707a6c0b6886262d404f5af92b4b33) - [dxvk] Always re-route mapped allocations to cached memory on tilers
+ - https://docs.vulkan.org/samples/latest/samples/performance/constant_data/README.html
+
+`d3d11.cachedDynamicResources = a` is also beneficial for performance on External GPUs (eGPU). If eGPU is used - `d3d11.cachedDynamicResources = a` is the recommended value. Additional Info: 
  - https://github.com/doitsujin/dxvk/issues/3694 
  - https://github.com/ewagner12/all-ways-egpu/wiki/AMD-Performance-Fixes
+
+If this option is set for specific application in [config.cpp](https://github.com/doitsujin/dxvk/blob/master/src/util/config/config.cpp), **DO NOT** change its value, unless you are using ARM SoC or External GPU (eGPU). 
 
 #### `d3d11.samplerAnisotropy`/`d3d9.samplerAnisotropy`
 
@@ -239,6 +245,12 @@ Observations from Digger1955's own testing:
  - https://asawicki.info/news_1740_vulkan_memory_types_on_pc_and_how_to_use_them
  - https://gpuopen.com/learn/video-memory-profiling-wpa/
 
-If this option is set for specific application in [config.cpp](https://github.com/doitsujin/dxvk/blob/master/src/util/config/config.cpp), **DO NOT** change its value, unless External GPU (eGPU) is used. If eGPU is used `d3d9.cachedDynamicBuffers = True` is the recommended value. Additional Info: 
+`d3d9.cachedDynamicBuffers = True` is universally beneficial for performance on ARM System-on-Chips (SoCs) (Qualcomm/MediaTek/Rockchip etc.) and theirs GPUs (Adreno/Mali/PowerVR etc.), due to their underlying architecture. If ARM SoC is used - `d3d9.cachedDynamicBuffers = True` is the recommended value. Additional Info:
+ - [e3d3f69](https://github.com/doitsujin/dxvk/commit/e3d3f69fe3707a6c0b6886262d404f5af92b4b33) - [dxvk] Always re-route mapped allocations to cached memory on tilers
+ - https://docs.vulkan.org/samples/latest/samples/performance/constant_data/README.html
+
+`d3d9.cachedDynamicBuffers = True` is also beneficial for performance on External GPUs (eGPU). If eGPU is used - `d3d9.cachedDynamicBuffers = True` is the recommended value. Additional Info: 
  - https://github.com/doitsujin/dxvk/issues/3694 
  - https://github.com/ewagner12/all-ways-egpu/wiki/AMD-Performance-Fixes
+
+If this option is set for specific application in [config.cpp](https://github.com/doitsujin/dxvk/blob/master/src/util/config/config.cpp), **DO NOT** change its value, unless you are using ARM SoC or External GPU (eGPU). 
