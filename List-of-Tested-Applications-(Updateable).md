@@ -6,7 +6,7 @@ List of Applications that have been tested (i.e. completed) by Digger1955 with p
 
 |                **Application**                |       **App Ver.**           |    **App Engine**    |                                   **Notes**                                 |
 | --------------------------------------------- | ---------------------------- | -------------------- | ----------------------------------------------------------------------------|
-| WarCraft 3                                    | 1.26a                        |                      |                                                                             |
+| WarCraft 3                                    | 1.26a                        |                      | Use `GCC` builds, if issues are observed on `MSVC` builds.                  |
 | Command & Conquer: Generals                   | 1.09 - SteamDB 13685961      | SAGE                 |                                                                             |
 | Command & Conquer: Generals - Zero Hour       | 1.05 - SteamDB 13685995      | SAGE                 |                                                                             |
 
@@ -15,7 +15,7 @@ List of Applications that have been tested (i.e. completed) by Digger1955 with p
 |                **Application**                |       **App Ver.**           |    **App Engine**    |                                   **Notes**                                 |
 | --------------------------------------------- | ---------------------------- | -------------------- | ----------------------------------------------------------------------------|
 | Borderlands 2 - Remastered                    | 1.8.5 - SteamDB 3902911      | Unreal Engine 3      |                                                                             |
-| Star Wars: Empire at War - Gold Pack          | SteamDB 15987880             | Alamo Game Engine    |                                                                             |
+| Star Wars: Empire at War - Gold Pack          | SteamDB 15987880             | Alamo Game Engine    | Use `GCC` builds, if issues are observed on `MSVC` builds.                  |
 | Heroes of Might and Magic V                   | 1.6                          | Silent Storm Engine  | Use `d3d9.maxAvailableMemory = 2048` to fix textures bug.                   |
 | HoMM V: Hammers of Fate                       | 2.1                          | Silent Storm Engine  | Use `d3d9.maxAvailableMemory = 2048` to fix textures bug.                   |
 | HoMM V: Tribes of the East                    | 3.1                          | Silent Storm Engine  | For Heroes 5.5 use DXVK x32 and `d3d9.maxAvailableMemory = 2048`            |
